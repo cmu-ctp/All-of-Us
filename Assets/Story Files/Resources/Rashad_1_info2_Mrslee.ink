@@ -15,7 +15,7 @@ Mrslee?Smiling "Hello {player_name}, nice to see you again! How are you doing?"
 -> Chat1
 
 ==Chat1==
-Mrslee?Smiling "I feel sleepy, but good! I’m looking for some <a>meditation</a> classes, maybe that would help me sleep better."
+Mrslee?Smiling "I feel sleepy, but good! I’m looking for some \{color=blue\}meditation\{/color\} classes, maybe that would help me sleep better."
 
 * Oh, no are you okay Mrs. Lee? 
 -> Chat2
@@ -25,7 +25,7 @@ Mrslee?Smiling "I feel sleepy, but good! I’m looking for some <a>meditation</a
 ==Chat2==
 Mrslee?Smiling "I will be okay, don’t worry. Sometimes, it is hard to sleep."
 Mrslee?Smiling "Eddie, my grandson, suggested physical activity; I already take fitness classed and help with Lila's class."
-Mrslee?Smiling "Then he suggest I ask my friends. Lila showed me this list of classes that teach meditation and <a>mindfulness exercises</a> here at the Community Center!"
+Mrslee?Smiling "Then he suggest I ask my friends. Lila showed me this list of classes that teach meditation and \{color=blue\}mindfulness exercises\{/color\} here at the Community Center!"
 Mrslee?Smiling "Eddie say maybe I need to make my brain tired too! If I cannot find an answer, I will ask for more help."
 
 * Eddie sounds like he knows what he's talking about.

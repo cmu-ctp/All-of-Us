@@ -6,7 +6,7 @@ VAR new_quest = ""
 -> intro
 
 == intro ==
-Rashad?Smiling "Hey {player_name}! Good news, I finished up the details for the <a>bookmobile</a> visit to the Community Center." 
+Rashad?Smiling "Hey {player_name}! Good news, I finished up the details for the \{color=blue\}bookmobile\{/color\} visit to the Community Center." 
 Rashad?Smiling "We’ll be able to give away free books. I am always excited about free books!"
 
 * That's amazing, Rashad! I love this energy.

@@ -51,7 +51,7 @@ Mrslee?Smiling "I want to know everything, and I feel so much less stress talkin
 
 
 ==OptionalQuestDetails1==
-Mrslee?Smiling "Doctor said "Mrs. Lee. Your <a>blood pressure</a> is ... a VERY good number." She asked how I feel. Lots of questions about me."
+Mrslee?Smiling "Doctor said "Mrs. Lee. Your \{color=blue\}blood pressure\{/color\} is ... a VERY good number." She asked how I feel. Lots of questions about me."
 
 * Yes, the appointment was for you!
   -> QuestDetails2
@@ -59,7 +59,7 @@ Mrslee?Smiling "Doctor said "Mrs. Lee. Your <a>blood pressure</a> is ... a VERY 
   -> QuestAcceptance
 
 ==QuestDetails2==
-Mrslee?Smiling "We talk about my headache. You know! My <a>eye exam</a> was so bad! She suggest I get glasses. So, I invited a friend from fitness class to go with me."
+Mrslee?Smiling "We talk about my headache. You know! My \{color=blue\}eye exam\{/color\} was so bad! She suggest I get glasses. So, I invited a friend from fitness class to go with me."
 Mrslee?Smiling "That's why I am getting aching like this. My eyes work so hard. So my head is aching. I will get glasses and my headache will stop."
 
 * It's great to have some answers!

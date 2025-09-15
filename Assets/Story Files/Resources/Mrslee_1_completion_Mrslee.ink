@@ -85,7 +85,7 @@ Mrslee?Neutral "I feel stress, {player_name}. I learn in library workshop that s
   
 ==Option3==
 # correct
-Mrslee?Smiling "I know that the drug can be named <a>lisinopril</a>. If I look it up in the drug portal, they give other names too?"
+Mrslee?Smiling "I know that the drug can be named \{color=blue\}lisinopril\{/color\}. If I look it up in the drug portal, they give other names too?"
 
 + Exactly! You can print out the information sheet and take it with you.
 -> Followup2 

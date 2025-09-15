@@ -26,7 +26,7 @@ Rashad?Smiling "Speaking of which, <i>you</i> look a little stressed. What's goi
 
 ==Chat2==
 
-Rashad?Neutral "<a>Neurodivergent</a> kids? What about them?" 
+Rashad?Neutral "\{color=blue\}Neurodivergent\{/color\} kids? What about them?" 
 
 * I want to figure out how to support children with sensory needs.
   -> Explain1
@@ -43,7 +43,7 @@ Rashad?Smiling "I can still tell you every location in town that had changing ta
 
 Rashad?Neutral "Libraries expect kids to make noise and mess, and sometimes to have a hard time with things. We're prepared. When we say that an event is kid-friendly, we really mean it."
 
-Rashad?Neutral "Children with <a>sensory needs</a> can have a great time doing regular social activities if we set them up for success." 
+Rashad?Neutral "Children with \{color=blue\}sensory needs\{/color\} can have a great time doing regular social activities if we set them up for success." 
 
 * What steps do you take to set them up for success?
   -> Suggestion1
@@ -58,7 +58,7 @@ Rashad?Neutral "Children with <a>sensory needs</a> can have a great time doing r
 # notification Rashad_Day 4_Inclusive activities account for mealtimes, nap times, and other kid-centric concerns_Mrcalindas4-1 
 
 
-Rashad?Smiling "<a>Inclusive</a> activities take into account that little people have big needs. We don't schedule over mealtime."
+Rashad?Smiling "\{color=blue\}Inclusive\{/color\} activities take into account that little people have big needs. We don't schedule over mealtime."
 
 Rashad?Smiling "We keep our events short enough to hold their attention span." 
 
@@ -66,9 +66,9 @@ Rashad?Smiling "If the kids are young enough to nap, we offer morning sessions a
 
 Rashad?Smiling "Like I said, we expect a reasonable, kid-appropriate amount of noise and mess. If there's an activity, we expect things to get spilled or dropped."
 
-Rashad?Smiling "I don't schedule <a>guided meditation</a> workshops during a crafting hour; that would be unfair to everyone involved."
+Rashad?Smiling "I don't schedule \{color=blue\}guided meditation\{/color\} workshops during a crafting hour; that would be unfair to everyone involved."
 
-Rashad?Smiling "I think some people still think of libraries as silent and <a>stuffy</a>. They don't know that we understand kids, and want them to participate in our programs."
+Rashad?Smiling "I think some people still think of libraries as silent and \{color=blue\}stuffy\{/color\}. They don't know that we understand kids, and want them to participate in our programs."
 
 * Rashad, you're brilliant. I've never met a lunch meeting I liked.
 -> Suggestion2
@@ -98,7 +98,7 @@ Rashad?Smiling "One thing you can do is make sure that any activities have clear
 
 Rashad?Smiling "This sounds silly for a library, but you'd be surprised how often it comes up. We offer quiet spaces that are near the activity, but not in the middle of things."
 
-Rashad?Smiling "Sometimes an activity is just too <a>stimulating</a>. I don't know what's going to be hard for a specific kid; my job is to provide the pressure valve if they need it."
+Rashad?Smiling "Sometimes an activity is just too \{color=blue\}stimulating\{/color\}. I don't know what's going to be hard for a specific kid; my job is to provide the pressure valve if they need it."
 
 Rashad?Smiling "We have plenty of "young children welcome" and "families included" events and workshops."
 

@@ -40,7 +40,7 @@ Elisa?Smiling "I'm nothing if not resourceful. Some combination of patience and 
 -> Explain1
 
 ==Explain1==
-Elisa?Neutral "What's up? I'm <a>all ears</a>."
+Elisa?Neutral "What's up? I'm \{color=blue\}all ears\{/color\}."
 
 * There's a part-time opening at the Library. I think you're a perfect fit!  
   -> Explain2

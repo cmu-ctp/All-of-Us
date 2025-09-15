@@ -32,7 +32,7 @@ Mrslee?Neutral "Good, but now I am feeling stress. Very, very stress."
 
 
 == QuestIntro ==
-Mrslee?Neutral "You know my grandson. Eddie? He coming back this weekend. I am excited! He's been away at school. He need medication from <a>pharmacy</a>, and I always feel scare."
+Mrslee?Neutral "You know my grandson. Eddie? He coming back this weekend. I am excited! He's been away at school. He need medication from \{color=blue\}pharmacy\{/color\}, and I always feel scare."
 
 + Aw, you sound upset; tell me why you're scared...
   -> QuestDetails1
@@ -40,7 +40,7 @@ Mrslee?Neutral "You know my grandson. Eddie? He coming back this weekend. I am e
   -> QuestAcceptance
 
 == QuestDetails1 ==
-Mrslee?Neutral "Last time, the <a>medicine</a> I pick up doesn't have <a>name</a> that Eddie say! I was so embarrass to ask <a>pharmacist</a>." 
+Mrslee?Neutral "Last time, the \{color=blue\}medicine\{/color\} I pick up doesn't have \{color=blue\}name\{/color\} that Eddie say! I was so embarrass to ask \{color=blue\}pharmacist\{/color\}." 
 Mrslee?Neutral "Eddie said it was right, but I worry he isn't so careful."
 
 + I understand! I think we can figure this out together.
@@ -49,7 +49,7 @@ Mrslee?Neutral "Eddie said it was right, but I worry he isn't so careful."
   -> QuestAcceptance
 
 ==QuestDetails2==
-Mrslee?Neutral "It is confusing! Eddie need his <a>blood pressure</a> medication. His blood pressure. <a>Too high</a>!"
+Mrslee?Neutral "It is confusing! Eddie need his \{color=blue\}blood pressure\{/color\} medication. His blood pressure. \{color=blue\}Too high\{/color\}!"
 
 + I hear you, Mrs. Lee. I would be happy to help you
   -> QuestAcceptance

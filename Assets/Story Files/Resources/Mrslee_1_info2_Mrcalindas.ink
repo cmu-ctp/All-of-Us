@@ -39,8 +39,8 @@ Mrcalindas?Neutral "Yes it's just so tragic that he passed. Heart attacks are no
   -> Explain1
 
 ==Explain1==
-Mrcalindas?Neutral "Yeah, <a>high blood pressure</a>, y'know. It can contribute to a fatal <a>heart attack<a> if you don't keep it in check."
-Mrcalindas?Neutral "With the right medications, lifestyle changes, and <a>at-home monitoring machines</a>, you really can improve your outcome."
+Mrcalindas?Neutral "Yeah, \{color=blue\}high blood pressure\{/color\}, y'know. It can contribute to a fatal \{color=blue\}heart attack\{/color\} if you don't keep it in check."
+Mrcalindas?Neutral "With the right medications, lifestyle changes, and \{color=blue\}at-home monitoring machines\{/color\}, you really can improve your outcome."
 
 
 + What resources exist for learning more? 
@@ -53,7 +53,7 @@ Mrcalindas?Neutral "With the right medications, lifestyle changes, and <a>at-hom
 # notification Mrcalindas_Day 1_Mrs. Lee can use Google to find a reliable resource to provide information about Eddie’s medication_Mrslee1-4
 
 Mrcalindas?Smiling "Actually, I got a minute. Let me show you a couple of things."
-Mrcalindas?Neutral "Some people just start with a visit to <a>Google</a>. They enter the drug name, and find some information that way. That's a good start, but we have better options." 
+Mrcalindas?Neutral "Some people just start with a visit to \{color=blue\}Google\{/color\}. They enter the drug name, and find some information that way. That's a good start, but we have better options." 
 
 + How does someone know the site is accurate?
 -> Explain3
@@ -64,7 +64,7 @@ Mrcalindas?Neutral "Some people just start with a visit to <a>Google</a>. They e
 # notification Mrcalindas_Day 1_Mrs. Lee can learn to use a secure online portal to look up drug information from a safe resource_Mrslee1-3
 
 Mrcalindas?Smiling "Great question. Lucky for us, there are several secure online resources that have been created just for this purpose."
-Mrcalindas?Smiling "Look at this one - it's a <a>drug information portal</a>, where you can look up medications. They work with doctors to make sure the information is useful and accurate."
+Mrcalindas?Smiling "Look at this one - it's a \{color=blue\}drug information portal\{/color\}, where you can look up medications. They work with doctors to make sure the information is useful and accurate."
 Mrcalindas?Smiling "And this one is a site for reading up on different health conditions - like high blood pressure. You can access them from here, or your home computer."
 Mrcalindas?Smiling "Rashad regularly helps patients from the Clinic access these resources at the Library."
 

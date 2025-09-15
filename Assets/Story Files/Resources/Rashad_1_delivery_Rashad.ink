@@ -18,7 +18,7 @@ Rashad?Smiling "Hey {player_name}! How's it going?"
 -> QuestIntro
 
 ==Chat1==
-Rashad?Neutral "I've been trying to <a>kickstart</a> some new programs, but the paperwork never ends. It kinda feels like I'm <a>stuck in quicksand</a>."
+Rashad?Neutral "I've been trying to \{color=blue\}kickstart\{/color\} some new programs, but the paperwork never ends. It kinda feels like I'm \{color=blue\}stuck in quicksand\{/color\}."
 Rashad?Neutral "I don't mean to complain, but this week, it all feels pretty overwhelming."
 
 * Yikes. That sounds tough. 
@@ -34,7 +34,7 @@ Rashad?Neutral "On top of that, the Library has been pretty hectic these days."
 -> QuestIntro
 
 ==QuestIntro==
-Rashad?Smiling "Well, now that you mention it. The Library has been super <a>slammed</a> lately, and I'm looking to fill that open position in the <a>Young Adult</a> Literature section..."
+Rashad?Smiling "Well, now that you mention it. The Library has been super \{color=blue\}slammed\{/color\} lately, and I'm looking to fill that open position in the \{color=blue\}Young Adult\{/color\} Literature section..."
 
 * Hmmm, I may be able to help. Can you tell me more?
 -> QuestDetails1
@@ -42,7 +42,7 @@ Rashad?Smiling "Well, now that you mention it. The Library has been super <a>sla
 -> QuestAcceptance
 
 ==QuestDetails1==
-Rashad?Neutral "Sure! It's perfect for someone who knows <a>young adult literature</a> and children's books. Ideally, someone with great people skills who doesn't mind <a>multi-tasking</a>."
+Rashad?Neutral "Sure! It's perfect for someone who knows \{color=blue\}young adult literature\{/color\} and children's books. Ideally, someone with great people skills who doesn't mind \{color=blue\}multi-tasking\{/color\}."
 Rashad?Neutral "Ugh. Just saying that out loud, it sounds like a big request!"
 
 * It doesn't sound that bad! Can you tell me more about the position? 
@@ -51,8 +51,8 @@ Rashad?Neutral "Ugh. Just saying that out loud, it sounds like a big request!"
 -> OptionalQuestDetails1
 
 ==OptionalQuestDetails1==
-Rashad?Neutral "It's probably a <a>shot in the dark</a> but if I can set up interviews by next week, that would be amazing."
-Rashad?Neutral "If I wasn't swimming in <a>admin</a> work, I'd probably have a chance to properly look for a good candidate."
+Rashad?Neutral "It's probably a \{color=blue\}shot in the dark\{/color\} but if I can set up interviews by next week, that would be amazing."
+Rashad?Neutral "If I wasn't swimming in \{color=blue\}admin\{/color\} work, I'd probably have a chance to properly look for a good candidate."
 
 * I may have someone for you. Is there anything else I should know? 
 -> QuestDetails2
@@ -60,8 +60,8 @@ Rashad?Neutral "If I wasn't swimming in <a>admin</a> work, I'd probably have a c
 -> QuestAcceptance
 
 ==QuestDetails2==
-Rashad?Neutral "This role would be part-time, maybe two or three <a>shifts</a> a week. I can be flexible about which shifts, honestly."
-Rashad?Neutral "They will need to learn the young adult section, so they can help <a>reshelve</a> books and run the help desk."
+Rashad?Neutral "This role would be part-time, maybe two or three \{color=blue\}shifts\{/color\} a week. I can be flexible about which shifts, honestly."
+Rashad?Neutral "They will need to learn the young adult section, so they can help \{color=blue\}reshelve\{/color\} books and run the help desk."
 Rashad?Neutral "I'd love someone who could take over storytime on Saturdays. We have a session in the morning and one in the afternoon to support as many families as possible." 
 
 * Sounds good.  Is there anything else I should keep in mind? 
@@ -70,8 +70,8 @@ Rashad?Neutral "I'd love someone who could take over storytime on Saturdays. We 
 -> QuestAcceptance
 
 ==OptionalQuestDetails2==
-Rashad?Neutral "I mean, it would be perfect for a student. They can study between questions at the <a>help desk</a>, and I can work around their class schedule."
-Rashad?Neutral "They'll need a solid <a>resume</a> and at least one <a>personal reference</a>. A teacher or community leader would be fine."
+Rashad?Neutral "I mean, it would be perfect for a student. They can study between questions at the \{color=blue\}help desk\{/color\}, and I can work around their class schedule."
+Rashad?Neutral "They'll need a solid \{color=blue\}resume\{/color\} and at least one \{color=blue\}personal reference\{/color\}. A teacher or community leader would be fine."
 
 * That's reasonable. You can count on me, Rashad!
 -> QuestAcceptance

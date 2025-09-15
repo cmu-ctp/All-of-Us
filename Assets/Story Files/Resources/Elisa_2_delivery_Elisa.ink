@@ -18,7 +18,7 @@ Elisa?Smiling "Hey, friend! How are you doing?"
 -> Chat2
 
 ==Chat1==
-Elisa?Smiling "You know ... I'm discovering that the paperwork and administration that goes along with my <a>transfer</a> to the state school to finish my degree is almost more stress than finals." 
+Elisa?Smiling "You know ... I'm discovering that the paperwork and administration that goes along with my \{color=blue\}transfer\{/color\} to the state school to finish my degree is almost more stress than finals." 
 
 Elisa?Neutral "But I have a list and I'm working my way through it. One ridiculous document at a time."
 
@@ -32,15 +32,15 @@ Elisa?Neutral "Where do I start? I'll skip the really boring things, like the ho
 
 Elisa?Neutral "Did you know you have to answer a million questions about study habits and noise preferences that they then use to match you with a roommate?"
 
-Elisa?Smiling "I am hoping to be approved for <a>off-campus housing</a>, but I'm filling out the roommate paperwork just in case." 
+Elisa?Smiling "I am hoping to be approved for \{color=blue\}off-campus housing\{/color\}, but I'm filling out the roommate paperwork just in case." 
 
-Elisa?Smiling "A lot of this is just <a>grinding</a> through, but there is one thing I don't understand, and I could use some help!"
+Elisa?Smiling "A lot of this is just \{color=blue\}grinding\{/color\} through, but there is one thing I don't understand, and I could use some help!"
 
 * I'm in. Just tell me what you need! 
 -> QuestIntro
 
 ==QuestIntro==
-Elisa?Smiling "One of the things I need is my <a>vaccination</a> records. We can't find them anywhere."
+Elisa?Smiling "One of the things I need is my \{color=blue\}vaccination\{/color\} records. We can't find them anywhere."
 
 Elisa?Neutral "I don't know how to go about replacing them if they don't turn up."
 

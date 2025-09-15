@@ -9,7 +9,7 @@ VAR new_quest = ""
 ~ new_quest = "Mrcalindas1.txt"
 # new_quest
 
-Mrcalindas?Smiling  "{player_name}! I have something for you from Paz. She worries that maybe you don't eat breakfast and sent you <a>ensaymada</a>. I knew you'd come in eventually!" 
+Mrcalindas?Smiling  "{player_name}! I have something for you from Paz. She worries that maybe you don't eat breakfast and sent you \{color=blue\}ensaymada\{/color\}. I knew you'd come in eventually!" 
 
 * What? Really? Mrs. Calindas always knows the way to my heart: food.
   -> Chat1
@@ -57,7 +57,7 @@ Mrcalindas?Neutral "We have so many programs, but sometimes it's hard to know wh
 Mrcalindas?Neutral "It is important. We care about our patients. During Covid, the community rallied behind us and we worked together."
 Mrcalindas?Neutral "It's important to keep that spirit alive by listening to what they want so we keep their trust."  
 
-* I never thought of it that way. People should be able to trust their <a>healthcare professionals</a>.
+* I never thought of it that way. People should be able to trust their \{color=blue\}healthcare professionals\{/color\}.
   -> QuestDetails2
 * You're absolutely right. I can help you with whatever you need.
   -> QuestAcceptance
@@ -76,7 +76,7 @@ Mrcalindas?Smiling "And can you ask Rashad what older people and students may ne
 
 * Great. I can do that!
   -> Goodbye
-* Talk to Rashad and Lila about the community? Well, that's <a>right up my alley</a>!
+* Talk to Rashad and Lila about the community? Well, that's \{color=blue\}right up my alley\{/color\}!
   -> Goodbye
 
 ==Goodbye==

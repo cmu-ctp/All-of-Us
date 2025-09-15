@@ -19,7 +19,7 @@ Lila?Smiling "Oh, hey {player_name}!"
 == Chat1 ==
 
 Lila?Smiling "It went really well! I was nervous, but thanks to Elisa’s fliers and Rashad’s help, we had a really nice turnout,"
-Lila?Smiling "We got a lot of sign-ups for the mentorship group. I’m hoping to host a <a>potluck</a> picnic for everyone while the weather is nice."
+Lila?Smiling "We got a lot of sign-ups for the mentorship group. I’m hoping to host a \{color=blue\}potluck\{/color\} picnic for everyone while the weather is nice."
 
 * I knew you could do it! How are you now?
 -> QuestIntro
@@ -45,8 +45,8 @@ Lila?Neutral "They recommended I get a few blood tests done, but I’m feeling a
 -> QuestOverview
 
 == QuestOverview ==
-Lila?Neutral "I agree. At least, in theory, I agree. One of my friends in college found out she had breast cancer when she found a <a>lump</a> one day, and she went right in for testing." 
-Lila?Neutral "Apparently Black women have a higher chance of developing breast cancer and some <a>autoimmune diseases</a>."
+Lila?Neutral "I agree. At least, in theory, I agree. One of my friends in college found out she had breast cancer when she found a \{color=blue\}lump\{/color\} one day, and she went right in for testing." 
+Lila?Neutral "Apparently Black women have a higher chance of developing breast cancer and some \{color=blue\}autoimmune diseases\{/color\}."
 Lila?Neutral "While a blood test won’t tell me everything, I know there are a lot of things it can rule out." 
 Lila?Neutral "I’m really worried about other health conditions I may be at risk for, especially as a Black woman."
 * I understand, that’s a really difficult spot to be in.
@@ -56,7 +56,7 @@ Lila?Neutral "I’m really worried about other health conditions I may be at ris
 
 ==QuestDetails1==
 Lila?Neutral "I want to know, but I’m scared. Going to the doctor is a little nerve wracking because of how the health system treats people of color."
-Lila?Neutral "Trisha is a great support for me especially because we face a lot of the same <a>systemic issues</a>."
+Lila?Neutral "Trisha is a great support for me especially because we face a lot of the same \{color=blue\}systemic issues\{/color\}."
 Lila?Neutral "Since she’s South-Asian, we still have different experiences. She doesn’t know a lot about Black women’s specific health issues."
 Lila?Neutral "It all makes going to the doctor sort of scary for me and I tend to freeze up."
 

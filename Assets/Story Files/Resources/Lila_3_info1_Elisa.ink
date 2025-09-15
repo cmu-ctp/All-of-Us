@@ -22,7 +22,7 @@ Elisa?Smiling "I’m doing well! I was just texting my mom and procrastinating m
 -> Explain1
 
 ==Chat2==
-Elisa?Smiling "My college’s GSA is doing an ice cream social fundraiser for <a>HIV/AIDS</a> research funding."
+Elisa?Smiling "My college’s GSA is doing an ice cream social fundraiser for \{color=blue\}HIV/AIDS\{/color\} research funding."
 Elisa?Smiling "I was already planning on going out to support with my friends, but I know I’m not the biggest sweet tooth in the house so I thought I’d see if my siblings were interested!"
 Elisa?Smiling "Also, it’s a convenient, fun way to get my family and my friends in the same place. I really want those parts of my life to come together."
 
