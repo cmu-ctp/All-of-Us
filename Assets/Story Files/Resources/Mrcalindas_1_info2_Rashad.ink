@@ -43,7 +43,7 @@ Rashad?Neutral "Oh yeah? What's up?"
 
 Rashad?Neutral "Oh? My input? What do you need to know?"
 
-* What community health issues or programs do older Library <a>patrons</a> ask about?
+* What community health issues or programs do older Library \{color=blue\}patrons\{/color\} ask about?
   -> Suggestion1
 * What does the community need to know about their own health?
   -> Suggestion1
@@ -54,11 +54,11 @@ Rashad?Neutral "Oh? My input? What do you need to know?"
 # notification Rashad_Day 1_Free health and mental well-being classes are useful to underserved communities_Mrcalindas1-3 
 
 
-Rashad?Smiling "We get a lot of requests for materials in various languages. This is important for English-as-a-second-language, or <a>ESL</a>, speakers to access our programming." 
+Rashad?Smiling "We get a lot of requests for materials in various languages. This is important for English-as-a-second-language, or \{color=blue\}ESL\{/color\}, speakers to access our programming." 
 
 Rashad?Smiling "Also, access to free health classes or mental health classes is really useful. The Library hosts a few workshops - some general basics - you know, things that apply to everyone."
 
-Rashad?Smiling "When Cheryl's mom, my mother-in-law, was diagnosed with <a>lupus</a>, an <a>auto-immune disorder</a>, she attended classes just for people with her diagnosis, and it really helped her feel more hopeful." 
+Rashad?Smiling "When Cheryl's mom, my mother-in-law, was diagnosed with \{color=blue\}lupus\{/color\}, an \{color=blue\}auto-immune disorder\{/color\}, she attended classes just for people with her diagnosis, and it really helped her feel more hopeful." 
 
 
 * Oh, those are really good points. What else? 
@@ -75,7 +75,7 @@ Rashad?Smiling "When Cheryl's mom, my mother-in-law, was diagnosed with <a>lupus
 
   Rashad?Neutral "I feel like there aren't a lot of places people can go to ask questions if they're scared; forming ongoing relationships make it possible to provide that sort of support."
 
-Rashad?Neutral "Combating <a>vaccine hesitancy</a> starts with building trust within the community."
+Rashad?Neutral "Combating \{color=blue\}vaccine hesitancy\{/color\} starts with building trust within the community."
  
  
 * I think Mr. Calindas will find this super helpful. Thanks, Rashad!

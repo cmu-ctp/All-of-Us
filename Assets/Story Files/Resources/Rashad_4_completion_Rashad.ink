@@ -29,7 +29,7 @@ Rashad?Neutral "You have information for the initiative? Spill it!"
  
 * Elisa and Mrs. Lee shared a lot of helpful tips. Here's what I learned.
 -> ReadyToSolve
-* I learned a lot from Mrs. Lee and Elisa. They are <a>gold mines</a> of information!
+* I learned a lot from Mrs. Lee and Elisa. They are \{color=blue\}gold mines\{/color\} of information!
 -> ReadyToSolve
  
 ==ReadyToSolve==
@@ -105,7 +105,7 @@ Rashad?Smiling "If it’s good for her, it must be useful for other people too, 
 
 == Followup42==
 
-Rashad?Smiling "Mrs. Lee is really good at <a>reading between the lines</a>." 
+Rashad?Smiling "Mrs. Lee is really good at \{color=blue\}reading between the lines\{/color\}." 
 
 Rashad?Smiling "It never even occurred to me that there could be the added benefit of making things easier for parents who work longer hours." 
 

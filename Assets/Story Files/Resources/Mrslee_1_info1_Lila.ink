@@ -48,7 +48,7 @@ Lila?Neutral "She's okay, right?"
 
 ==Explain2==
 Lila?Neutral "Oh! Eddie mentioned that she offered to pick up a prescription for him. Is this related?"
-Lila?Neutral "He mentioned that he has an appointment next month with a new doctor closer to school, but he needs one more <a>refill</a>."
+Lila?Neutral "He mentioned that he has an appointment next month with a new doctor closer to school, but he needs one more \{color=blue\}refill\{/color\}."
 
 * It is! She's nervous about getting it right.
   -> Suggestion1
@@ -58,7 +58,7 @@ Lila?Neutral "He mentioned that he has an appointment next month with a new doct
 # notification Lila_Day 1_Mrs. Lee could ask Lila to pick up the prescription for her_Mrslee1-1
 
 Lila?Neutral "I feel her pain; the first time I picked up a prescription for Trisha, I must have double checked it 20 times."
-Lila?Neutral "It's hard when doctors use a <a>brand-name</a> for a drug and the pharmacy fills with a <a>generic</a>. How is anyone supposed to just KNOW that?" 
+Lila?Neutral "It's hard when doctors use a \{color=blue\}brand-name\{/color\} for a drug and the pharmacy fills with a \{color=blue\}generic\{/color\}. How is anyone supposed to just KNOW that?" 
 Lila?Smiling "Tell you what - I need to pick up a prescription for Trisha tonight; can I pick up Eddie's prescription up for Mrs. Lee? 
 Lila?Smiling "Have her stop by and give me the information, if that would help. "
 

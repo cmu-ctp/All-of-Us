@@ -47,11 +47,11 @@ Mrcalindas?Smiling "You made a good showing, my friend. And don't discount the t
 
 ==Explain1==
 
-Mrcalindas?Neutral "Diabetes is a long-term health condition that requires ongoing <a>monitoring</a>. Outcomes can be quite good, and managing the condition can be quite successful with the right tools."
+Mrcalindas?Neutral "Diabetes is a long-term health condition that requires ongoing \{color=blue\}monitoring\{/color\}. Outcomes can be quite good, and managing the condition can be quite successful with the right tools."
 
 Mrcalindas?Neutral "I am guessing that we are discussing Type 2 diabetes - which is sometimes referred to as "adult onset diabetes"." 
 
-Mrcalindas?Neutral "As we age, sometimes our bodies produce less <a>insulin</a> than we need. Or they become less effective at using the insulin we do create." 
+Mrcalindas?Neutral "As we age, sometimes our bodies produce less \{color=blue\}insulin\{/color\} than we need. Or they become less effective at using the insulin we do create." 
 
 Mrcalindas?Neutral "Does that help?"
 
@@ -62,7 +62,7 @@ Mrcalindas?Neutral "Does that help?"
 
 ==Explain2==
 
-Mrcalindas?Neutral "Insulin is created by an organ called the <a>pancreas</a>. Much of the food we eat is broken down into sugars, which our body uses as fuel. Insulin is like a key that allows our cells to use that fuel."
+Mrcalindas?Neutral "Insulin is created by an organ called the \{color=blue\}pancreas\{/color\}. Much of the food we eat is broken down into sugars, which our body uses as fuel. Insulin is like a key that allows our cells to use that fuel."
 
 Mrcalindas?Neutral "If there isn't enough insulin, or your body doesn't know what to do with the insulin that is created, too much blood sugar stays in your bloodstream, where it can cause harm over the long-term."
 
@@ -93,7 +93,7 @@ Mrcalindas?Smiling "To summarize, though, eat small portions, make sure you do s
 # notification Mrcalindas_Day 1_Work with your doctor to create a plan that combines diet, exercise, monitoring, and medicine to control your blood sugar and manage your diabetes_Elisa1-2 
 
 
-Mrcalindas?Smiling "Well, it's fairly simple. Other than looking after your diet and exercising regularly, you'd be monitoring your blood sugar levels at home via a <a>blood glucose meter</a>."
+Mrcalindas?Smiling "Well, it's fairly simple. Other than looking after your diet and exercising regularly, you'd be monitoring your blood sugar levels at home via a \{color=blue\}blood glucose meter\{/color\}."
 Mrcalindas?Smiling "How often you have to monitor those levels varies from person-to-person, but it's usually once a day."
 Mrcalindas?Smiling "Otherwise, treatment can include oral medications or insulin therapy via injections."
 Mrcalindas?Smiling "Find a doctor - an endocrinologist - you feel comfortable with. They will be your partner in navigating those choices."

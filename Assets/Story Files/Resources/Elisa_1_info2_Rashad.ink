@@ -83,7 +83,7 @@ Rashad?Smiling "They can look up diabetes or research drugs before they start ta
 
 Rashad?Smiling "Our cookbook section is very diverse, and we have several titles about diabetic cooking for different cuisines. Cheryl has checked a few of them out just to see what they had to say."
 
-Rashad?Smiling "She got the recipe for a mean <a>saag paneer</a> from one of them. A lot of diabetic cookbooks try to keep the recipes approachable. No 30 ingredient, 20 step, special tools cooking." 
+Rashad?Smiling "She got the recipe for a mean \{color=blue\}saag paneer\{/color\} from one of them. A lot of diabetic cookbooks try to keep the recipes approachable. No 30 ingredient, 20 step, special tools cooking." 
 
 * What is diabetes, anyway? I still don't really understand.
   -> Suggestion2
@@ -96,9 +96,9 @@ Rashad?Smiling "She got the recipe for a mean <a>saag paneer</a> from one of the
 ~ notification = "Rashad_Day 1_Treating diabetes has to do with regulating blood sugar levels_Elisa1-4"
 # notification Rashad_Day 1_Treating diabetes has to do with regulating blood sugar levels_Elisa1-4
 
-Rashad?Smiling "It has to do with the <a>pancreas</a>. <a>Insulin</a> is stuff in your bloodstream that regulates blood sugar levels- that's how they're actually able to diagnose diabetes."
+Rashad?Smiling "It has to do with the \{color=blue\}pancreas\{/color\}. \{color=blue\}Insulin\{/color\} is stuff in your bloodstream that regulates blood sugar levels- that's how they're actually able to diagnose diabetes."
 
-Rashad?Smiling "If your <a>blood sugar</a> levels are too high, they know your insulin levels are out of balance. So your pancreas needs a support team."
+Rashad?Smiling "If your \{color=blue\}blood sugar\{/color\} levels are too high, they know your insulin levels are out of balance. So your pancreas needs a support team."
 
 Rashad?Neutral "Uncontrolled blood sugar has all sorts of implications - it affects every system of the body. Skin, eyes, blood vessels. It can be serious."
 

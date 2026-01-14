@@ -31,10 +31,10 @@ Mrcalindas?Neutral "Kidding aside, what's up? You have my undivided attention."
 
 Mrcalindas?Neutral "This is a good question." 
 Mrcalindas?Neutral "One of the things people don't understand when they start the process of finding a therapist is that there are many different types of therapy. Different therapists use different approaches." 
-Mrcalindas?Neutral "Most people think of <a>psychotherapy</a> when they imagine therapy. The 'tell me about your childhood' portrayal we see on TV. That's one option, but there are many others." 
-Mrcalindas?Neutral "<a>Cognitive Behavioral Therapy</a>, or <a>CBT</a>, and <a>Dialectical Behavioral Therapy</a>, or <a>DBT</a>, are related schools of thought."
-Mrcalindas?Neutral "They both focus on giving you tool kits for engaging with your <a>emotions</a> and changing your reactions and patterns." 
-Mrcalindas?Neutral "Other options include <a>group therapy</a>, <a>biofeedback</a> and <a>mindfulness</a> practices. There are many tools out there to be explored."
+Mrcalindas?Neutral "Most people think of \{color=blue\}psychotherapy\{/color\} when they imagine therapy. The 'tell me about your childhood' portrayal we see on TV. That's one option, but there are many others." 
+Mrcalindas?Neutral "\{color=blue\}Cognitive Behavioral Therapy\{/color\}, or \{color=blue\}CBT\{/color\}, and \{color=blue\}Dialectical Behavioral Therapy\{/color\}, or \{color=blue\}DBT\{/color\}, are related schools of thought."
+Mrcalindas?Neutral "They both focus on giving you tool kits for engaging with your \{color=blue\}emotions\{/color\} and changing your reactions and patterns." 
+Mrcalindas?Neutral "Other options include \{color=blue\}group therapy\{/color\}, \{color=blue\}biofeedback\{/color\} and \{color=blue\}mindfulness\{/color\} practices. There are many tools out there to be explored."
 Mrcalindas?Neutral "Some therapists combine different types, so I suggest asking questions. And understand that not every therapeutic dynamic is a good fit."
 Mrcalindas?Neutral "If something isn't working, try someone else. I tried two different therapists before I found one that felt right." 
  
@@ -57,8 +57,8 @@ Mrcalindas?Neutral "There are many good resources out there."
 ~ notification = "Mrcalindas_Day 3_Telehealath options might make therapy easier to schedule_Rashad3-4"
 # notification Mrcalindas_Day 3_Telehealath options might make therapy easier to schedule_Rashad3-4
 
-Mrcalindas?Neutral "Oh, yes. <a>Teletherapy</a> is great for people who need flexibility. You can talk to your therapist using a computer or a phone, which is relatively new!"
-Mrcalindas?Smiling "You use a specialized <a>video chat</a> application that's secure. So, like Zoom, but built for doctors with privacy in mind."
+Mrcalindas?Neutral "Oh, yes. \{color=blue\}Teletherapy\{/color\} is great for people who need flexibility. You can talk to your therapist using a computer or a phone, which is relatively new!"
+Mrcalindas?Smiling "You use a specialized \{color=blue\}video chat\{/color\} application that's secure. So, like Zoom, but built for doctors with privacy in mind."
 
 * Really? Is it better than in-person therapy?
   -> Explain4
@@ -68,7 +68,7 @@ Mrcalindas?Smiling "You use a specialized <a>video chat</a> application that's s
 Mrcalindas?Neutral "Teletherapy can be just as great as in-person, sometimes in different ways. It's especially useful if scheduling is a barrier."
 Mrcalindas?Neutral "Also, sometimes the distance provided by teletherapy can help people feel more comfortable talking openly."
 Mrcalindas?Neutral "Obviously, some people prefer being in-person, and that's okay." 
-Mrcalindas?Neutral "Since Covid, we've seen a lot of advances around <a>telehealth</a> in general, not just for therapy." 
+Mrcalindas?Neutral "Since Covid, we've seen a lot of advances around \{color=blue\}telehealth\{/color\} in general, not just for therapy." 
 Mrcalindas?Neutral "Did you know you can do telehealth appointments for your cat? I learned that this week!"
 
 * Okay, so what would you tell someone who wants teletherapy?

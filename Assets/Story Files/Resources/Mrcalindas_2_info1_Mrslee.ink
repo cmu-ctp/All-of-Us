@@ -24,7 +24,7 @@ Mrslee?Smiling "Me? Oh! That is very nice."
   -> Explain1
 
 ==Chat2==
-Mrslee?Smiling "Oh, {player_name} you are so kind. My <a>aerobics</a> class make me feel good! Maybe sometime you can join me." 
+Mrslee?Smiling "Oh, {player_name} you are so kind. My \{color=blue\}aerobics\{/color\} class make me feel good! Maybe sometime you can join me." 
 
 * Well, I actually want to ask some questions about your classes.
   -> Explain1
@@ -43,7 +43,7 @@ Mrslee?Smiling "What is your question? I want to help."
 ==Explain2==
 Mrslee?Smiling "She is moving here? To live with Giancarlo? That is nice. She might join a class with me! Aerobic activity is very good for mind and body." 
 
-Mrslee?Smiling "I read that exercise fights depression. And <a>dementia</a>. Getting older is hard. Exercise helps."
+Mrslee?Smiling "I read that exercise fights depression. And \{color=blue\}dementia\{/color\}. Getting older is hard. Exercise helps."
 
 * How would one get started?
   -> Suggestion1
@@ -57,7 +57,7 @@ Mrslee?Smiling "I read that exercise fights depression. And <a>dementia</a>. Get
 
 Mrslee?Smiling "Well, they say she need to talk to doctor before starting new physical activity. I guess Giancarlo know that already."
 
-Mrslee?Smiling "Maybe Giancarlo can bring her here. We can help pick right class for her comfort. Swimming, aerobics, <a>tai chi</a>. The Community Center offers a little of everything." 
+Mrslee?Smiling "Maybe Giancarlo can bring her here. We can help pick right class for her comfort. Swimming, aerobics, \{color=blue\}tai chi\{/color\}. The Community Center offers a little of everything." 
 
 
 * That sounds great! What about the social benefits?

@@ -28,7 +28,7 @@ Mrcalindas?Smiling "It is! She says she loves unicorns, even though they don't e
 
 ==Chat2==
 
-Mrcalindas?Smiling "If you did, she'd love you forever. I'm actually a bit worried about her visit. It's exciting, but she's <a>autistic</a>, and changes to her routine can be hard." 
+Mrcalindas?Smiling "If you did, she'd love you forever. I'm actually a bit worried about her visit. It's exciting, but she's \{color=blue\}autistic\{/color\}, and changes to her routine can be hard." 
 
 * Oh, really? How old is Brooklyn now? 
 -> QuestIntro
@@ -40,7 +40,7 @@ Mrcalindas?Smiling "If you did, she'd love you forever. I'm actually a bit worri
 
 Mrcalindas?Neutral "Brooklyn is 9. She's such a determined little girl; now that we know that autism is why she faces challenges with some things, we have better tools for her."
 
-Mrcalindas?Neutral "Jessica is nervous about her staying with us for a whole week, but she has a work commitment, and I think we are a better <a>childcare</a> option than hiring someone."
+Mrcalindas?Neutral "Jessica is nervous about her staying with us for a whole week, but she has a work commitment, and I think we are a better \{color=blue\}childcare\{/color\} option than hiring someone."
 
 Mrcalindas?Smiling  "Brooklyn and my mother are best buddies. I think it will be good for both of them. Maybe not for my nerves - who knows what trouble they're going to cause!"
 
@@ -53,9 +53,9 @@ Mrcalindas?Neutral "I would love to know what resources exist in Bloomwood to he
 
 ==QuestDetails1==
 
-Mrcalindas?Neutral "Of course! This is an act of faith - in all of us - on Jessica's part. I know that Brooklyn needs understanding adults who know how to respond to her <a>sensory needs</a>." 
+Mrcalindas?Neutral "Of course! This is an act of faith - in all of us - on Jessica's part. I know that Brooklyn needs understanding adults who know how to respond to her \{color=blue\}sensory needs\{/color\}." 
 
-Mrcalindas?Neutral "I was also hoping there might be some kid-friendly events coming up that might be <a>accessible</a> to people with different <a>disabilities</a>."
+Mrcalindas?Neutral "I was also hoping there might be some kid-friendly events coming up that might be \{color=blue\}accessible\{/color\} to people with different \{color=blue\}disabilities\{/color\}."
 
 
 * Can you be specific about some of the needs Brooklyn has?
@@ -64,7 +64,7 @@ Mrcalindas?Neutral "I was also hoping there might be some kid-friendly events co
   -> QuestAcceptance
 
 ==QuestDetails2==
-Mrcalindas?Neutral "Oh yes. Sometimes the sounds of everything can make her ears hurt. Also, if there's a lot going on and no way to step back, sometimes she can feel very <a>overstimulated</a>."
+Mrcalindas?Neutral "Oh yes. Sometimes the sounds of everything can make her ears hurt. Also, if there's a lot going on and no way to step back, sometimes she can feel very \{color=blue\}overstimulated\{/color\}."
 
 Mrcalindas?Neutral "Knowing more about the possible activities can help us prepare." 
 

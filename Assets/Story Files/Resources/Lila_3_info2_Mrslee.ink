@@ -15,7 +15,7 @@ Mrslee?Smiling "{player_name}! Wonderful to see you."
 -> Chat1
 
 ==Chat1==
-Mrslee?Smiling "Did you hear that people from mentorship group have joined <a>water fitness</a>? We just had class! I feel so happy for Lila!"
+Mrslee?Smiling "Did you hear that people from mentorship group have joined \{color=blue\}water fitness\{/color\}? We just had class! I feel so happy for Lila!"
 
 * That's great! How’s was class?
 -> Chat2

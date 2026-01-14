@@ -18,7 +18,7 @@ Mrslee?Smiling "Hello, {player_name}! I got Eddie's medicine. I ask the pharmaci
 
 
 ==Chat1==
-Mrslee?Neutral "I'm overwhelmed! Everything is harder alone and I just can't get rid of this <a>headache</a>."
+Mrslee?Neutral "I'm overwhelmed! Everything is harder alone and I just can't get rid of this \{color=blue\}headache\{/color\}."
 
 * You've been having headaches?
   -> QuestIntro
@@ -41,10 +41,10 @@ Mrslee?Neutral "Headache, headache. I get like this all the time. No big deal. E
   -> QuestDetails2
 
 ==QuestDetails1==
-Mrslee?Neutral "I talk to my sister on a <a>video chat</a>. She said it was fine. Only stress."
+Mrslee?Neutral "I talk to my sister on a \{color=blue\}video chat\{/color\}. She said it was fine. Only stress."
 Mrslee?Neutral "She said sometimes her head aches when she worry too much. Or when her sleep is bad. Doctors don't fix worry. They make worry."
 
-* Have you gotten it checked out at the <a>doctor</a>'s office?
+* Have you gotten it checked out at the \{color=blue\}doctor\{/color\}'s office?
   -> QuestDetails2
 * I'd like to help if you'd let me.
   -> QuestAcceptance
@@ -73,7 +73,7 @@ Mrslee?Neutral "I am not sure. They come. They go. I am fine."
   -> QuestAcceptance
 
 ==QuestAcceptance==
-Mrslee?Smiling "I suppose Eddie would like if I ask a doctor. I feel nervous about the appointment and <a>scheduling</a>... that makes me, well, it makes me headache thinking about it."
+Mrslee?Smiling "I suppose Eddie would like if I ask a doctor. I feel nervous about the appointment and \{color=blue\}scheduling\{/color\}... that makes me, well, it makes me headache thinking about it."
 
 * I can definitely help you.
   -> Goodbye

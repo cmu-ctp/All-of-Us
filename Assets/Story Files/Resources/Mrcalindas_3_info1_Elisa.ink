@@ -7,7 +7,7 @@ VAR new_quest = ""
 
 ===intro===
 
-Elisa?Smiling "Hey {player_name}! <a>Hitting the books</a>? Or are you tutoring someone?" 
+Elisa?Smiling "Hey {player_name}! \{color=blue\}Hitting the books\{/color\}? Or are you tutoring someone?" 
 
 * Hit a book? Rashad would never forgive me! hah!
   -> Chat1
@@ -27,7 +27,7 @@ Elisa?Smiling "Hah. You usually keep everything together, right? How are things 
 
 Elisa?Smiling "Today's an easy day. No tests to study for, all my homework is under control"
 
-Elisa?Smiling "I even got to hang out with my folks over coffee this morning. So, I have time. <a>Lay it on me</a>!" 
+Elisa?Smiling "I even got to hang out with my folks over coffee this morning. So, I have time. \{color=blue\}Lay it on me\{/color\}!" 
 
 * That's so sweet! I hope you never get too busy for coffee wit your folks.
   -> Chat3
@@ -67,7 +67,7 @@ Elisa?Neutral "A tech question? And you didn't just look it up? Or watch a video
 
 Elisa?Smiling "Well, when I taught my abuela, we made sure to just turn on the largest font size so she could read everything clearly."
 
-Elisa?Smiling "You know what they say - add an <a>accessibility feature</a>, and everyone uses it, not just seniors or people with <a>disabilities</a>."
+Elisa?Smiling "You know what they say - add an \{color=blue\}accessibility feature\{/color\}, and everyone uses it, not just seniors or people with \{color=blue\}disabilities\{/color\}."
 
 Elisa?Smiling "Turns out I prefer the text on my phone as big as it'll go too, even if it makes easier for nosy siblings to read over my shoulder."
 

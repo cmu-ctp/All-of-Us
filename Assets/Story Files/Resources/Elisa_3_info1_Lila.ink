@@ -49,7 +49,7 @@ Lila?Smiling "Thanks. I think I’m done now. What can I do for you?"
 
 ==Explain1==
 
-Lila?Neutral "<a>ADHD</a> is more common than most people would guess, though it doesn’t come up often in preschool; the official estimate is something like 2.5% of the world’s population has it."
+Lila?Neutral "\{color=blue\}ADHD\{/color\} is more common than most people would guess, though it doesn’t come up often in preschool; the official estimate is something like 2.5% of the world’s population has it."
 
 Lila?Neutral "ADHD stands for Attention Deficit/Hyperactivity Disorder." 
 
@@ -87,11 +87,11 @@ Lila?Neutral "Not to say boys aren't affected - again, the stereotype used to be
 # notification Lila_Day 3_The key to determining whether to pursue ADHD assessment or not is to ask is this pattern interfering with this person’s success?_Elisa3-1 
 
 
-Lila?Neutral "Well, we know now that ADHD has three different <a>manifestations</a>. There’s the "classic" hyperactive  or impulsive type, there’s inattentive type."
+Lila?Neutral "Well, we know now that ADHD has three different \{color=blue\}manifestations\{/color\}. There’s the "classic" hyperactive  or impulsive type, there’s inattentive type."
 
 Lila?Neutral "Then there’s mixed – someone who manifests aspects of both." 
 
-Lila?Neutral "One of the things Trisha didn’t know until recently is that young women who are labeled "<a>chatterboxes</a>" or "<a>social butterflies</a>" might actually be demonstrating <a>hyperactivity</a>."
+Lila?Neutral "One of the things Trisha didn’t know until recently is that young women who are labeled "\{color=blue\}chatterboxes\{/color\}" or "\{color=blue\}social butterflies\{/color\}" might actually be demonstrating \{color=blue\}hyperactivity\{/color\}."
 
 Lila?Neutral "It’s not good for anyone when a behavior that gets in the way of learning or feeling comfortable with yourself gets chalked up to being just one aspect of a specific gender!" 
 
@@ -99,7 +99,7 @@ Lila?Neutral "Again, in the last little while, we have started challenging a lot
 
 Lila?Neutral "And calling girls "social butterflies" undercut the seriousness of their struggles to regulate their attention. They were overlooked and struggled unnecessarily." 
 
-Lila?Smiling "One key to identifying hyperactive ADHD is seeing that someone struggles to <a>self-regulate</a> their <a>impulsiveness</a> and it creates a pattern that is an obstacle to their success." 
+Lila?Smiling "One key to identifying hyperactive ADHD is seeing that someone struggles to \{color=blue\}self-regulate\{/color\} their \{color=blue\}impulsiveness\{/color\} and it creates a pattern that is an obstacle to their success." 
 
 * That’s hyperactive type – what about inattentive type? 
   -> Suggestion2
@@ -111,7 +111,7 @@ Lila?Smiling "One key to identifying hyperactive ADHD is seeing that someone str
 # notification Lila_Day 3_Distractedness is a trait that might lead someone to being assessed for ADHD_Elisa3-2 
 
 
-Lila?Smiling "Again, the key to whether or not to pursue <a>assessment</a> is to ask ‘is this a pattern and is it interfering with this person’s success?’" 
+Lila?Smiling "Again, the key to whether or not to pursue \{color=blue\}assessment\{/color\} is to ask ‘is this a pattern and is it interfering with this person’s success?’" 
 
 Lila?Smiling "Inattentive type ADHD manifests as an inability to properly regulate attention or to keep track of things or ideas."
 

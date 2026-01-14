@@ -81,7 +81,7 @@ Mrslee?Smiling "I never want Eddie to feel stress about appointments. So scared,
 -> Followup42
 
 ==Followup42==
-Mrslee?Neutral "Dr. Lee did not share his information, and did not tell me about <a>high blood pressure</a> or <a>heart disease</a>. I feel sad and angry. I did not know."
+Mrslee?Neutral "Dr. Lee did not share his information, and did not tell me about \{color=blue\}high blood pressure\{/color\} or \{color=blue\}heart disease\{/color\}. I feel sad and angry. I did not know."
 Mrslee?Smiling "I want to know my health business!"
 
 * You are making great strides! 

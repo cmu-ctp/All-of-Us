@@ -67,7 +67,7 @@ Lila?Smiling "The hardest thing to wrap my head around is that a therapist is li
 Lila?Smiling "You tell them things so they can help you be well. This isn't picking a friend; it's picking a..."
 Lila?Smiling "Well, it's like picking a service professional, or a contractor." 
 Lila?Smiling "It also blows my mind that not every therapist takes every insurance plan. So, honestly? I start by asking that question first."
-Lila?Neutral "It sucks to find someone you might vibe with and hit the <a>insurance</a> wall. Have your <a>insurance card</a> ready so you can give them your information."
+Lila?Neutral "It sucks to find someone you might vibe with and hit the \{color=blue\}insurance\{/color\} wall. Have your \{color=blue\}insurance card\{/color\} ready so you can give them your information."
 Lila?Neutral "Most offices can tell you right then if they accept your plan."
 
 * Interesting. Any advice about how to get started?
@@ -80,10 +80,10 @@ Lila?Neutral "Most offices can tell you right then if they accept your plan."
 ~ notification = "Lila_Day 3_Online tools can help narrow down possible therapists with information about styles of therapy, availability, location, and affordability_Rashad3-2"
 # notification Lila_Day 3_Online tools can help narrow down possible therapists with information about styles of therapy, availability, location, and affordability_Rashad3-2
 
-Lila?Smiling "When I looked for a Black therapist, I used an online tool to search in our area. The tool allows you to filter options based on <a>therapy method</a>, insurance, or <a>out-of-pocket</a> cost."
+Lila?Smiling "When I looked for a Black therapist, I used an online tool to search in our area. The tool allows you to filter options based on \{color=blue\}therapy method\{/color\}, insurance, or \{color=blue\}out-of-pocket\{/color\} cost."
 Lila?Smiling "Also, sometimes they include other information, like religious background, if their practice is faith-influenced."
-Lila?Smiling "In some circumstances, it might matter that some therapists charge based on a <a>sliding scale</a>, meaning the cost of the session is based on your income to make it affordable."
-Lila?Smiling "When I called, we set up an <a>intake appointment</a> to get to know each other. I asked questions about race-based stress to know that she was actually prepared to help me."
+Lila?Smiling "In some circumstances, it might matter that some therapists charge based on a \{color=blue\}sliding scale\{/color\}, meaning the cost of the session is based on your income to make it affordable."
+Lila?Smiling "When I called, we set up an \{color=blue\}intake appointment\{/color\} to get to know each other. I asked questions about race-based stress to know that she was actually prepared to help me."
 Lila?Neutral "I did a bunch of reading so I was able to ask about different types of therapy."
 Lila?Neutral "I wrote down questions because I knew I'd be nervous, but a good therapist knows this isn't easy."
 

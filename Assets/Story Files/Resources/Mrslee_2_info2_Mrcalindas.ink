@@ -24,7 +24,7 @@ Mrcalindas?Smiling "They cover all different types of health conditions and are 
   -> Explain1
 
 ==Chat2==
-Mrcalindas?Smiling "Yup, our doors are open around the clock, 7 days a week. We provide <a>urgent care</a> support, so people can avoid the <a>emergency department</a>."
+Mrcalindas?Smiling "Yup, our doors are open around the clock, 7 days a week. We provide \{color=blue\}urgent care\{/color\} support, so people can avoid the \{color=blue\}emergency department\{/color\}."
 
 * So the Health Clinic offers options other than going to the emergency room?
   -> Explain2

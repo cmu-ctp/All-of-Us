@@ -20,7 +20,7 @@ Elisa?Neutral "Buenos dias, {player_name}. How's it going?"
 ==Chat1==
 Elisa?Neutral "Oh, it's probably nothing. I mean, not nothing, but it will be okay." 
 
-Elisa?Neutral "Gosh, that sounds worse than it is. My mom got results from her <a>bloodwork</a> yesterday and I'm a little worried about her."
+Elisa?Neutral "Gosh, that sounds worse than it is. My mom got results from her \{color=blue\}bloodwork\{/color\} yesterday and I'm a little worried about her."
 
 * Do you want to talk about it?  
 -> Chat2
@@ -34,9 +34,9 @@ Elisa?Neutral "I don't know. I'm starting by doing my research, and figuring out
 -> QuestIntro
 
 ==QuestIntro==
-Elisa?Smiling "Well, since you asked, how much do you know about <a>diabetes</a>? I want to know as much as I can, so I can support my mom with her <a>diagnosis</a>."
+Elisa?Smiling "Well, since you asked, how much do you know about \{color=blue\}diabetes\{/color\}? I want to know as much as I can, so I can support my mom with her \{color=blue\}diagnosis\{/color\}."
 
-Elisa?Neutral "I've been reading medical websites - like the <a>CDC</a> and the <a>Mayo Clinic</a> and watching YouTube shows about diabetic cooking."
+Elisa?Neutral "I've been reading medical websites - like the \{color=blue\}CDC\{/color\} and the \{color=blue\}Mayo Clinic\{/color\} and watching YouTube shows about diabetic cooking."
 
 Elisa?Neutral "Just... everything I could find about being diagnosed and the lifestyle changes that come with."
 
@@ -46,9 +46,9 @@ Elisa?Neutral "Just... everything I could find about being diagnosed and the lif
 -> QuestAcceptance
 
 ==QuestDetails1==
-Elisa?Neutral "What I know is that her bloodwork came back, and her doctor wants her to go to an <a>endocrinologist</a>. <a>Type 2 diabetes</a>."
+Elisa?Neutral "What I know is that her bloodwork came back, and her doctor wants her to go to an \{color=blue\}endocrinologist\{/color\}. \{color=blue\}Type 2 diabetes\{/color\}."
 
-Elisa?Neutral "Her <a>A1C</a> is high. Apparently that's a long-term measure of your <a>blood sugar</a>." 
+Elisa?Neutral "Her \{color=blue\}A1C\{/color\} is high. Apparently that's a long-term measure of your \{color=blue\}blood sugar\{/color\}." 
 
 * Huh. Is that new for her?
 -> QuestDetails2

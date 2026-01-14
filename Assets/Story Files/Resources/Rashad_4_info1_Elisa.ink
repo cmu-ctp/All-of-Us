@@ -8,7 +8,7 @@ VAR new_quest = ""
 
 ==intro==
 
-Elisa?Smiling "Hi {player_name}! How have you been? Are you curious to hear how my <a>succulent</a> plants are doing? If not, I'm going to tell you anyway."
+Elisa?Smiling "Hi {player_name}! How have you been? Are you curious to hear how my \{color=blue\}succulent\{/color\} plants are doing? If not, I'm going to tell you anyway."
 
 * Hey Elisa! I’m doing well. Tell me about the succulents. 
 -> Chat1
@@ -26,7 +26,7 @@ Elisa?Smiling "Plus, when I transfer, I won't have the Nature Club to get me by,
 -> Explain1
 
 ==Chat2==
-Elisa?Smiling "Caring for plants is great stress relief. This year, we had a stress reliever event during finals week and I spent hours making a <a>terrarium</a> - it was perfect."
+Elisa?Smiling "Caring for plants is great stress relief. This year, we had a stress reliever event during finals week and I spent hours making a \{color=blue\}terrarium\{/color\} - it was perfect."
 Elisa?Smiling "It’s a relaxing activity that makes me remember my abuela, and the fun times we shared. She loved making terrariums." 
 
 * Your joy is really great to see. Your grandma would be happy! 
@@ -36,7 +36,7 @@ Elisa?Smiling "It’s a relaxing activity that makes me remember my abuela, and 
 
 ==Chat3==
 Elisa?Smiling "I really miss my abuela, I learned so much from her. I remember when I taught her how to use her first iPhone." 
-Elisa?Smiling "Tech duty with the grandparents, you know how it is. Her first selfie <a>was fire</a>, honestly."
+Elisa?Smiling "Tech duty with the grandparents, you know how it is. Her first selfie \{color=blue\}was fire\{/color\}, honestly."
 
 * Speaking of selfies, Elisa, I think you might be the person I need. 
 -> Explain1
@@ -73,7 +73,7 @@ Elisa?Smiling "I learned a lot about how to cope from her; she was just so gentl
 
 Elisa?Smiling "It’s also nice to have someone besides your parents to lean on for support."
 
-Elisa?Smiling "Plus, we taught each other a lot of interesting skills. My <a>pupusas</a> would not be what they are today, without her."
+Elisa?Smiling "Plus, we taught each other a lot of interesting skills. My \{color=blue\}pupusas\{/color\} would not be what they are today, without her."
 
 * Oh, Elisa! I'm so glad you had that bond!
 -> Suggestion2
@@ -88,7 +88,7 @@ Elisa?Smiling "My parents are out in the world making ends meet and holding the 
 
 Elisa?Smiling "My abuela admitted to me that she was afraid she was going to get left behind. I helped her combat that, and she made me feel like the smartest chica ever." 
 
-Elisa?Smiling "She really valued her independence, so helping her with technology really gave her a sense of <a>agency</a>. Plus, I could tell she was happy to spend time with me, and taught me so many random skills."
+Elisa?Smiling "She really valued her independence, so helping her with technology really gave her a sense of \{color=blue\}agency\{/color\}. Plus, I could tell she was happy to spend time with me, and taught me so many random skills."
 
 Elisa?Smiling "If you need a picture hung? I can hang it for you; that picture is never falling down. Thanks, abuela."
 
